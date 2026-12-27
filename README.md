@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Syed Saqib </h1>
+<h1 align="center">Hi, I'm Syed Saquib </h1>
 <h3 align="center">
 Software Engineer (Backend & AI) | Agentic Workflows & RAG | Building Intelligent Systems & High-Throughput APIs with Node.js, Express, PostgreSQL & Docker
 </h3>
