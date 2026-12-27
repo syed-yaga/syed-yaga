@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Syed Saqib </h1>
 <h3 align="center">
-Backend Developer focused on building scalable APIs, payment systems, and production-ready backend services.
+Software Engineer (Backend & AI) | Agentic Workflows & RAG | Building Intelligent Systems & High-Throughput APIs with Node.js, Express, PostgreSQL & Docker
 </h3>
 
 ---
