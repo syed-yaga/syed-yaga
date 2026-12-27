@@ -7,6 +7,20 @@ Software Engineer (Backend & AI) | Agentic Workflows & RAG | Building Intelligen
 
 ## Featured Projects
 
+### AirNEET — Offline-First AI Tutor (Socratic RAG)
+- Local LLM inference using Ollama (Llama 3.2)
+- NCERT-grounded RAG with nomic-embed-text embeddings
+- Hybrid retrieval using cosine similarity & keyword ranking
+- Socratic tutoring with streaming responses & source references
+- Offline session persistence & AI-powered mistake analysis
+- On-demand cloud sync via Express API + mentor review dashboard
+- Built with Next.js, TypeScript, Node.js & Express
+
+**Current RAG Scope:** NCERT Class 11 Biology — Biomolecules  
+**GitHub:** https://github.com/syed-yaga/AirNEET
+
+---
+
 ### Stripe Payment Microservice (Production-Ready)
 - JWT Authentication + Protected APIs  
 - Stripe Payment Integration (PaymentIntents)  
